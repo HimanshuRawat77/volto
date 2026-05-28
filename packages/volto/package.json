@@ -304,7 +304,7 @@
     "lodash-webpack-plugin": "0.11.6",
     "mini-css-extract-plugin": "2.7.2",
     "moment-locales-webpack-plugin": "1.2.0",
-    "postcss": "8.4.31",
+    "postcss": "8.5.10",
     "postcss-flexbugs-fixes": "5.0.2",
     "postcss-less": "6.0.0",
     "postcss-load-config": "3.1.4",
